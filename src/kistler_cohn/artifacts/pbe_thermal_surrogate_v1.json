@@ -1,0 +1,21 @@
+{
+  "model": "NeuralPBEThermalSurrogate",
+  "device": "cpu",
+  "gpu_name": "cpu",
+  "n_samples_total": 2048,
+  "n_train": 1740,
+  "n_test": 308,
+  "width": 192,
+  "epochs": 320,
+  "data_gen_seconds": 42.55,
+  "train_seconds": 9.84,
+  "test_d50_mae_um": 0.69,
+  "test_d50_r2": 0.99561,
+  "test_fines_mae_pct_pts": 1.023,
+  "test_peak_bulk_temp_mae_c": 0.175,
+  "test_peak_plume_temp_mae_c": 0.224,
+  "test_min_freeze_margin_mae_c": 0.265,
+  "test_min_wall_temp_mae_c": 0.359,
+  "test_max_ice_mm_mae": 0.085,
+  "test_igg_denat_mae_pct_pts": 0.0044
+}

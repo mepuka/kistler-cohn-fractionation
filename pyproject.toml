@@ -1,0 +1,84 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kistler-cohn"
+version = "0.1.0"
+description = "Mechanistic chemical engineering modeling, unit-operation simulation, DAG flowsheet analysis, and plant-scale QbD tooling for Kistler-Nitschmann and Cohn cold-ethanol plasma protein fractionation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Process Engineering & Biochemical Thermodynamics" },
+]
+keywords = [
+    "chemical-engineering",
+    "bioprocess-engineering",
+    "plasma-fractionation",
+    "kistler-nitschmann",
+    "cohn-fractionation",
+    "thermodynamics",
+    "unit-operations",
+    "process-simulation",
+]
+dependencies = [
+    "numpy>=2.0.0",
+    "scipy>=1.14.0",
+    "pydantic>=2.9.0",
+    "networkx>=3.4.0",
+    "pandas>=2.2.0",
+    "matplotlib>=3.9.0",
+    "plotly>=5.24.0",
+    "typer>=0.12.0",
+    "rich>=13.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-cov>=5.0.0",
+    "mypy>=1.13.0",
+    "ruff>=0.8.0",
+    "pandas-stubs>=2.2.0",
+]
+ml = [
+    "torch>=2.5.0",
+]
+
+[project.scripts]
+kistler-cohn = "kistler_cohn.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kistler_cohn"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "examples"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "N", "RUF"]
+ignore = ["E501", "N802", "N803", "N806", "N812", "RUF001", "RUF002", "RUF003"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+packages = ["kistler_cohn"]
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = [
+    "scipy.*",
+    "networkx.*",
+    "matplotlib.*",
+    "plotly.*",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

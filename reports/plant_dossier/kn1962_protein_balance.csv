@@ -1,0 +1,11 @@
+protein,feed_kg,igg_bulk_pct,albumin_bulk_pct,recovered_ethanol_pct,precipitate_b_pct,precipitate_iv_pct,distillation_bottoms_pct,closure_pct
+albumin,200.0,0.09,78.21,0.0,0.09,9.35,12.25,100.0
+igg,57.5,76.49,0.05,0.0,3.09,11.68,8.69,100.0
+iga,10.5,2.93,1.16,0.0,74.76,13.0,8.15,100.0
+igm,6.5,5.5,0.71,0.0,85.72,7.61,0.46,100.0
+fibrinogen,11.5,4.33,0.64,0.0,86.29,7.04,1.71,100.0
+transferrin,14.0,0.27,0.63,0.0,0.26,73.89,24.95,100.0
+alpha1_antitrypsin,7.5,0.41,7.84,0.0,0.41,68.13,23.2,100.0
+haptoglobin,6.5,0.68,0.68,0.0,0.63,64.11,33.89,100.0
+alpha2_macroglobulin,12.0,2.0,0.42,0.0,43.01,36.43,18.14,100.0
+beta_lipoprotein,14.0,0.84,1.35,0.0,76.51,15.03,6.27,100.0

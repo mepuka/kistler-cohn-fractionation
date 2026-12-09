@@ -1,0 +1,53 @@
+{
+  "model": "NeuralSolubilityClosure",
+  "device": "cpu",
+  "gpu_name": "cpu",
+  "epochs": 2500,
+  "train_seconds": 8.99,
+  "mechanistic_baseline_rmse_pct": 7.077,
+  "hybrid_ml_closure_rmse_pct": 2.961,
+  "rmse_reduction_factor": 2.39,
+  "mean_abs_delta_ln_s": 0.358,
+  "per_protein_rmse_pct": {
+    "albumin": {
+      "mechanistic": 1.12,
+      "hybrid_ml": 0.9
+    },
+    "igg": {
+      "mechanistic": 4.75,
+      "hybrid_ml": 4.67
+    },
+    "iga": {
+      "mechanistic": 8.68,
+      "hybrid_ml": 5.0
+    },
+    "igm": {
+      "mechanistic": 4.68,
+      "hybrid_ml": 3.6
+    },
+    "fibrinogen": {
+      "mechanistic": 0.73,
+      "hybrid_ml": 0.94
+    },
+    "transferrin": {
+      "mechanistic": 7.3,
+      "hybrid_ml": 1.59
+    },
+    "alpha1_antitrypsin": {
+      "mechanistic": 7.68,
+      "hybrid_ml": 4.44
+    },
+    "haptoglobin": {
+      "mechanistic": 15.1,
+      "hybrid_ml": 0.95
+    },
+    "alpha2_macroglobulin": {
+      "mechanistic": 5.44,
+      "hybrid_ml": 1.27
+    },
+    "beta_lipoprotein": {
+      "mechanistic": 3.08,
+      "hybrid_ml": 1.21
+    }
+  }
+}

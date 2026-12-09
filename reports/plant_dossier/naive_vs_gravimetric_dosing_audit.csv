@@ -1,0 +1,6 @@
+vessel_id,target_etoh_vol_pct,exact_achieved_vol_pct,naive_achieved_vol_pct,overshoot_pct_pts,volume_contraction_l,excess_ethanol_wasted_l
+rx_precip_a,19.0,19.0,19.68,0.676,78.5,50.3
+rx_precip_b,12.0,12.0,12.33,0.335,18.0,9.7
+rx_precip_gg,25.0,25.0,25.56,0.557,31.8,21.9
+rx_precip_iv,40.0,40.0,41.05,1.048,136.5,143.4
+rx_precip_c,40.0,40.0,40.46,0.463,4.0,4.1

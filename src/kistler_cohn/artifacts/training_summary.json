@@ -1,0 +1,76 @@
+{
+  "solubility_closure": {
+    "model": "NeuralSolubilityClosure",
+    "device": "cpu",
+    "gpu_name": "cpu",
+    "epochs": 2500,
+    "train_seconds": 8.99,
+    "mechanistic_baseline_rmse_pct": 7.077,
+    "hybrid_ml_closure_rmse_pct": 2.961,
+    "rmse_reduction_factor": 2.39,
+    "mean_abs_delta_ln_s": 0.358,
+    "per_protein_rmse_pct": {
+      "albumin": {
+        "mechanistic": 1.12,
+        "hybrid_ml": 0.9
+      },
+      "igg": {
+        "mechanistic": 4.75,
+        "hybrid_ml": 4.67
+      },
+      "iga": {
+        "mechanistic": 8.68,
+        "hybrid_ml": 5.0
+      },
+      "igm": {
+        "mechanistic": 4.68,
+        "hybrid_ml": 3.6
+      },
+      "fibrinogen": {
+        "mechanistic": 0.73,
+        "hybrid_ml": 0.94
+      },
+      "transferrin": {
+        "mechanistic": 7.3,
+        "hybrid_ml": 1.59
+      },
+      "alpha1_antitrypsin": {
+        "mechanistic": 7.68,
+        "hybrid_ml": 4.44
+      },
+      "haptoglobin": {
+        "mechanistic": 15.1,
+        "hybrid_ml": 0.95
+      },
+      "alpha2_macroglobulin": {
+        "mechanistic": 5.44,
+        "hybrid_ml": 1.27
+      },
+      "beta_lipoprotein": {
+        "mechanistic": 3.08,
+        "hybrid_ml": 1.21
+      }
+    }
+  },
+  "pbe_thermal_surrogate": {
+    "model": "NeuralPBEThermalSurrogate",
+    "device": "cpu",
+    "gpu_name": "cpu",
+    "n_samples_total": 2048,
+    "n_train": 1740,
+    "n_test": 308,
+    "width": 192,
+    "epochs": 320,
+    "data_gen_seconds": 42.55,
+    "train_seconds": 9.84,
+    "test_d50_mae_um": 0.69,
+    "test_d50_r2": 0.99561,
+    "test_fines_mae_pct_pts": 1.023,
+    "test_peak_bulk_temp_mae_c": 0.175,
+    "test_peak_plume_temp_mae_c": 0.224,
+    "test_min_freeze_margin_mae_c": 0.265,
+    "test_min_wall_temp_mae_c": 0.359,
+    "test_max_ice_mm_mae": 0.085,
+    "test_igg_denat_mae_pct_pts": 0.0044
+  }
+}
